@@ -1,3 +1,27 @@
+# Virtual Environment
+.venv/
 venv/
+env/
+
+# Dataset
 Dataset/
-runs/
+dataset/
+
+# Model Weights
+*.pt
+*.pth
+*.onnx
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# Environment Variables
+.env
+
+# Temporary Files
+*.log
+.DS_Store
